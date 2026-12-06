@@ -1,6 +1,6 @@
-<div align="center">
+﻿<div align="center">
 
-<img src="assets/cover.png" alt="CARRION achievement guide cover" width="340">
+<img src="assets/cover_v2.png" alt="CARRION achievement guide cover" width="340">
 
 # CARRION
 
@@ -27,3 +27,4 @@ No permanent missables are expected on the suggested route. I recommend getting 
 Credits for maps, videos and references are in the PDF.
 
 — NightRaiden
+

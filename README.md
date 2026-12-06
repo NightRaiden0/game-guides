@@ -15,11 +15,12 @@ collectible routes and notes from my playthroughs.
 ## Featured Guides
 
 <a href="guides/phantom-blade-zero/"><img src="guides/phantom-blade-zero/assets/cover.png" width="250"></a>
-<a href="guides/carrion/"><img src="guides/carrion/assets/cover.png" width="250"></a>
+<a href="guides/carrion/"><img src="guides/carrion/assets/cover_v2.png" width="250"></a>
 
 More guides will be added as I complete new games.
 
 If you find anything missing or incorrect, feel free to open an issue.
 
 â€” NightRaiden
+
 
