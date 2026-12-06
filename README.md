@@ -1,4 +1,4 @@
-﻿# NightRaiden's Game Guides
+# NightRaiden's Game Guides
 
 I enjoy completing games and hunting achievements.
 
@@ -10,6 +10,7 @@ collectible routes and notes from my playthroughs.
 | Game | Achievements | Guide |
 |---|:---:|---|
 | Phantom Blade Zero | 66/66 | [View Guide](guides/phantom-blade-zero/) |
+| CARRION | 21/21 | [View Guide](guides/carrion/) |
 
 ## Featured Guide
 
